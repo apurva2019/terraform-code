@@ -1,0 +1,9 @@
+**/.terraform/*
+*.tfstate
+*.tfstate.*
+.terraform.lock.hcl
+*.pem
+*.pub
+*-key*
+crash.log
+.DS_Store
